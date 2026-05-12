@@ -1,0 +1,22 @@
+body{
+    margin: 50px auto;
+    text-align: center;
+}
+button{
+    font-size:20px;
+    
+   
+}
+.calc{
+    border:3px solid #008000;
+    display:inline-flex;
+    flex-direction: column;
+   
+
+} 
+.buttongroup{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+     margin:30px auto;
+
+}
